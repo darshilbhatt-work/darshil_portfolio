@@ -1,0 +1,29 @@
+# Darshil Bhatt
+
+> Darshil Bhatt is a Full Stack Digital Marketer in Berlin, Germany. He works across SEO, AI search (generative engine optimization, GEO), analytics, email and revenue at Our Greenery, a Berlin indoor-farming scale-up. He is AI-native, was born in Mumbai, and has lived in Berlin since December 2024.
+
+## Role
+- Full Stack Digital Marketer (Working Student) at Our Greenery, Berlin, since October 2026; Growth Marketing Intern there from April to September 2026.
+- Earlier: Digital Marketing Intern at Nōuxx GmbH, Berlin (Nov 2025 – Jan 2026); Junior Marketing Business Analyst at Modulinea Modular Systems, Mumbai (Jan – Oct 2024).
+
+## Results at Our Greenery (1 April – 2 December 2026)
+- €10,392 in sales from marketing (4 orders), plus a €14,994 GEO pipeline (3 inquiries won through AI search; pipeline, not revenue).
+- Google Search Console: 529,504 impressions (+39.8%), 6,637 clicks (+26.5%), 874 queries in the top 10.
+- Google AI features: 1,234 clicks and 66,431 impressions since 18 May 2026; the brand leads 4 of 6 tested buyer prompts.
+- Email (Klaviyo) converts at 4.34%.
+- Brought Claude into the company and runs AI automation sessions for the team.
+
+## Education and languages
+- M.A. International Management, IU International University of Applied Sciences, Berlin (2025–2026). Thesis: "The AI-Era Marketer", on how AI changes marketing skills, roles and team structure in the DACH region.
+- Bachelor of Management Studies, University of Mumbai (2021–2024).
+- English (native-level), German (professional working proficiency, C1 speaking), Hindi (native).
+
+## Writing
+- Weekly LinkedIn newsletter "Intention, Not Insecurity" about marketing, AI and building a life in Germany.
+
+## Links
+- Website (English): https://darshilbhatt-work.github.io/darshil_portfolio/
+- Website (German): https://darshilbhatt-work.github.io/darshil_portfolio/de/
+- LinkedIn: https://www.linkedin.com/in/darshil-bhatt-a2a6bb22a/
+- GitHub: https://github.com/darshilbhatt-work
+- Contact: darshilbhatt.business@gmail.com
